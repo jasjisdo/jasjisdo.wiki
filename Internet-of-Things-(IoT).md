@@ -34,3 +34,9 @@ The Internet of Things (IoT) is a network of Internet-connected devices that tra
 _**The Internet of Things (IoT) is a network of Internet-connected or network-connected devices, cyber physical systems or technology enhanced (“smart”) everyday objects that transmit embedded sensor data to the cloud for central processing. Once the data is collected, it can be analyzed to provide meaningful, actionable insights. Cloud providers offer services such as AWS IoT Core, Azure IoT, Google Cloud IoT Core, which enable the secure central collection of sensor data via gateways.**_
 
 ---
+
+# Cloud IoT Services
+
+* [AWS IoT Core](https://aws.amazon.com/iot-core/)
+* [Azure IoT](https://azure.microsoft.com/en-us/solutions/iot)
+* [Google Cloud IoT Core](https://cloud.google.com/iot-core)
