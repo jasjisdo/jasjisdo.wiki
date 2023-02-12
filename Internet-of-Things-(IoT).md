@@ -24,7 +24,7 @@ Definition 5: https://news.microsoft.com/de-de/microsoft-erklaert-was-ist-das-in
 [DE]
 Das Internet of Things (IoT) (deutsch: Internet der Dinge) ist ein Netzwerk von mit dem Internet verbundenen Geräten, die eingebettete Sensordaten zur zentralen Verarbeitung an die Cloud übermitteln. Sobald die Daten gesammelt sind, können sie analysiert werden, um aussagekräftige, verwertbare Erkenntnisse zu gewinnen. Diese Sensoren können in alltägliche Gegenstände wie Mobiltelefone, Waschmaschinen, Fahrzeuge oder tragbare Geräte eingebettet sein. Sie können aber auch Komponenten größerer Maschinen und Systeme wie Flugzeuge, Motoren oder Ölplattformen sein.
 
-[EN translated with https://www.deepl.com/translator]
+[EN translated with [https://www.deepl.com/translator](https://www.deepl.com/translator)]
 The Internet of Things (IoT) is a network of Internet-connected devices that transmit embedded sensor data to the cloud for central processing. Once the data is collected, it can be analyzed to provide meaningful, actionable insights. These sensors can be embedded in everyday objects such as cell phones, washing machines, vehicles or wearable devices. They can also be components of larger machines and systems such as aircraft, engines or oil platforms.
 
 **My consolidated definition:**
