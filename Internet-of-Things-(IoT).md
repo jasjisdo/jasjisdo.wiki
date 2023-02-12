@@ -31,7 +31,7 @@ The Internet of Things (IoT) is a network of Internet-connected devices that tra
 
 **My consolidated definition:**
 
-_**The Internet of Things (IoT) is a network of Internet-connected or other network-connected devices, cyber physical systems or technology enhanced (“smart”) everyday objects that transmit embedded sensor data to the cloud for central processing. Once the data is collected, it can be analyzed to provide meaningful, actionable insights. Cloud providers offer services such as AWS IoT Core, Azure IoT, Google Cloud IoT Core, which enable the secure central collection of sensor data via gateways.**_
+_**The Internet of Things (IoT) is a network of Internet-connected or other network-connected devices, cyber physical systems or technology enhanced (“smart”) everyday objects that transmit embedded sensor data to the cloud for central processing. Once the data is collected, it can be analyzed to provide meaningful, actionable insights. Cloud providers offer services such as AWS IoT Core, Azure IoT, Google Cloud IoT Core, which enable the secure central collection of sensor data via IoT-gateways.**_
 
 ---
 
